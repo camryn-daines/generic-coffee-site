@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Generic Coffee Co.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">Generic Coffee Co.</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#location">Location</a></li>
+      </ul>
+      <a href="#location" class="btn btn-nav">Order Online</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1 class="hero-headline">Freshly brewed.<br>Thoughtfully crafted.</h1>
+      <p class="hero-sub">A neighborhood café serving ethically sourced beans and handcrafted drinks.</p>
+      <div class="hero-buttons">
+        <a href="#menu" class="btn btn-primary">View Menu</a>
+        <a href="#location" class="btn btn-secondary">Find Us</a>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span class="scroll-hint-label">Scroll</span>
+      <div class="scroll-arrow">
+        <svg width="20" height="28" viewBox="0 0 20 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="1" y="1" width="18" height="26" rx="9" stroke="#B2967D" stroke-width="1.5"/>
+          <circle class="scroll-dot" cx="10" cy="8" r="3" fill="#B2967D"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-split">
+        <div class="about-text">
+          <span class="section-label">Our Story</span>
+          <h2 class="section-heading">More than a cup of coffee.</h2>
+          <p class="about-body">We believe coffee should slow life down in the best way. That's why we roast in small batches, source responsibly, and design spaces that feel like home.</p>
+          <p class="about-body">Every drink is crafted with intention — from the farm it came from to the hands that made it. Pull up a chair. Stay a while.</p>
+          <a href="#menu" class="btn btn-outline-cocoa">Explore Our Menu</a>
+        </div>
+        <div class="about-image">
+          <div class="about-img-placeholder">
+            <div class="about-img-inner">
+              <span class="about-img-icon">☕</span>
+              <span class="about-img-text">Barista at work</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="why-us-grid">
+        <div class="why-card">
+          <span class="why-icon">🌱</span>
+          <h4>Ethically Sourced</h4>
+          <p>Every bean traced back to responsible, sustainable farms.</p>
+        </div>
+        <div class="why-card">
+          <span class="why-icon">☕</span>
+          <h4>Small-Batch Roasting</h4>
+          <p>Roasted fresh weekly for peak flavor and aroma.</p>
+        </div>
+        <div class="why-card">
+          <span class="why-icon">🪑</span>
+          <h4>Work-Friendly Seating</h4>
+          <p>Cozy corners and power outlets. Your new favorite office.</p>
+        </div>
+        <div class="why-card">
+          <span class="why-icon">⚡</span>
+          <h4>Fast, Welcoming Service</h4>
+          <p>Warm smiles and drinks ready before you settle in.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== MENU ===================== -->
+  <section class="menu" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">What We Serve</span>
+        <h2 class="section-heading">Crafted for every craving.</h2>
+        <p class="section-sub">Seasonal ingredients. Consistent craft. Always worth coming back for.</p>
+      </div>
+      <div class="menu-grid">
+
+        <div class="menu-card">
+          <div class="menu-card-icon">☕</div>
+          <div class="menu-card-body">
+            <h3 class="menu-item-name">Espresso</h3>
+            <p class="menu-item-desc">Bold, rich, and classic. Single or double shot pulled to order.</p>
+            <span class="menu-item-price">$3.50</span>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div class="menu-card-icon">🥛</div>
+          <div class="menu-card-body">
+            <h3 class="menu-item-name">Cappuccino</h3>
+            <p class="menu-item-desc">Creamy, smooth, and balanced. Velvety microfoam on every cup.</p>
+            <span class="menu-item-price">$4.50</span>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div class="menu-card-icon">🧊</div>
+          <div class="menu-card-body">
+            <h3 class="menu-item-name">Cold Brew</h3>
+            <p class="menu-item-desc">Slow-steeped for 18 hours. Ultra smooth with zero bitterness.</p>
+            <span class="menu-item-price">$5.00</span>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div class="menu-card-icon">🍵</div>
+          <div class="menu-card-body">
+            <h3 class="menu-item-name">Matcha Latte</h3>
+            <p class="menu-item-desc">Earthy, balanced, and calming. Ceremonial grade matcha with oat milk.</p>
+            <span class="menu-item-price">$5.50</span>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div class="menu-card-icon">🥐</div>
+          <div class="menu-card-body">
+            <h3 class="menu-item-name">Croissant</h3>
+            <p class="menu-item-desc">Buttery layers, freshly baked each morning. Best enjoyed warm.</p>
+            <span class="menu-item-price">$3.75</span>
+          </div>
+        </div>
+
+        <div class="menu-card menu-card--cta">
+          <div class="menu-card-body">
+            <h3 class="menu-cta-heading">There's more<br>on the menu.</h3>
+            <p class="menu-item-desc">Seasonal specials, house-made syrups, and rotating pastries await.</p>
+            <a href="#location" class="btn btn-cocoa-sm">Visit to Explore</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== GALLERY ===================== -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">The Experience</span>
+        <h2 class="section-heading">A place worth returning to.</h2>
+      </div>
+    </div>
+    <div class="gallery-carousel-wrapper">
+      <div class="gallery-carousel" id="galleryCarousel">
+
+        <div class="gallery-slide">
+          <div class="gallery-img gallery-img--1">
+            <div class="gallery-overlay"><span>Latte Art</span></div>
+          </div>
+        </div>
+
+        <div class="gallery-slide">
+          <div class="gallery-img gallery-img--2">
+            <div class="gallery-overlay"><span>Espresso Pour</span></div>
+          </div>
+        </div>
+
+        <div class="gallery-slide">
+          <div class="gallery-img gallery-img--3">
+            <div class="gallery-overlay"><span>Cozy Seating</span></div>
+          </div>
+        </div>
+
+        <div class="gallery-slide">
+          <div class="gallery-img gallery-img--4">
+            <div class="gallery-overlay"><span>Storefront</span></div>
+          </div>
+        </div>
+
+        <div class="gallery-slide">
+          <div class="gallery-img gallery-img--5">
+            <div class="gallery-overlay"><span>Pastry &amp; Coffee</span></div>
+          </div>
+        </div>
+
+      </div>
+      <button class="carousel-btn carousel-btn--prev" id="carouselPrev" aria-label="Previous">&#8592;</button>
+      <button class="carousel-btn carousel-btn--next" id="carouselNext" aria-label="Next">&#8594;</button>
+    </div>
+    <div class="carousel-dots" id="carouselDots"></div>
+  </section>
+
+  <!-- ===================== LOCATION ===================== -->
+  <section class="location" id="location">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Come Find Us</span>
+        <h2 class="section-heading">We're right around the corner.</h2>
+      </div>
+      <div class="location-split">
+        <div class="location-info">
+          <div class="location-block">
+            <h4>Address</h4>
+            <p>123 Maple Street<br>Your City, ST 00000</p>
+          </div>
+          <div class="location-block">
+            <h4>Hours</h4>
+            <ul class="hours-list">
+              <li><span>Mon – Fri</span><span>7:00 am – 6:00 pm</span></li>
+              <li><span>Sat – Sun</span><span>8:00 am – 7:00 pm</span></li>
+            </ul>
+          </div>
+          <div class="location-block">
+            <h4>Contact</h4>
+            <p>(555) 000-1234<br>hello@genericcoffee.co</p>
+          </div>
+          <a href="https://maps.google.com" target="_blank" rel="noopener" class="btn btn-cocoa">Get Directions</a>
+        </div>
+        <div class="location-map">
+          <div class="map-placeholder">
+            <div class="map-inner">
+              <div class="map-pin">📍</div>
+              <p>Generic Coffee Co.</p>
+              <p class="map-address">123 Maple Street</p>
+              <a href="https://maps.google.com" target="_blank" rel="noopener" class="map-link">Open in Google Maps →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CTA ===================== -->
+  <section class="cta-section">
+    <div class="container cta-inner">
+      <div class="cta-testimonial">
+        <span class="cta-quote">"Best coffee in the neighborhood."</span>
+        <span class="cta-attribution">— Local regular</span>
+      </div>
+      <h2 class="cta-heading">Your next favorite coffee spot is waiting.</h2>
+      <p class="cta-sub">Stop by today and experience coffee done right.</p>
+      <div class="cta-buttons">
+        <a href="https://maps.google.com" target="_blank" rel="noopener" class="btn btn-linen">Get Directions</a>
+        <a href="#menu" class="btn btn-outline-linen">View Menu</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-col footer-brand">
+        <span class="footer-logo">Generic Coffee Co.</span>
+        <p>A neighborhood café dedicated to great coffee, good company, and a space that feels like home.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram" class="social-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <circle cx="12" cy="12" r="4"></circle>
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
+            </svg>
+          </a>
+          <a href="#" aria-label="Facebook" class="social-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+            </svg>
+          </a>
+          <a href="#" aria-label="Twitter / X" class="social-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col footer-nav">
+        <h5>Navigate</h5>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#location">Location &amp; Hours</a></li>
+          <li><a href="#">Order Online</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col footer-contact">
+        <h5>Visit Us</h5>
+        <p>123 Maple Street<br>Your City, ST 00000</p>
+        <p class="footer-hours">Mon–Fri: 7am – 6pm<br>Sat–Sun: 8am – 7pm</p>
+        <p>(555) 000-1234</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <span>&copy; 2025 Generic Coffee Co. All rights reserved.</span>
+        <span>Designed by <a href="#">Generic Web Studio</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
